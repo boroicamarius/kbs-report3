@@ -1,0 +1,23 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Data & Technical Analysis
+# talib is optional - install with: pip install talib (or use NumPy fallbacks)
+# talib>=0.4.28
+ccxt>=4.0.0
+
+# Optimization & Utilities
+optuna>=3.0.0
+tqdm>=4.65.0
+
+# Plotting & Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Development
+jupyter>=1.0.0
+ipython>=8.10.0
+pytest>=7.0.0
